@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-900 text-slate-100 antialiased;
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-800;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-500;
+}
+
+/* Form inputs */
+input, textarea, select {
+  @apply bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-slate-100;
+  @apply focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent;
+  @apply placeholder:text-slate-500;
+}
+
+input:disabled, textarea:disabled, select:disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+/* Buttons */
+.btn {
+  @apply px-4 py-2 rounded-lg font-medium transition-all duration-150;
+  @apply focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-slate-900;
+  @apply disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-primary {
+  @apply bg-emerald-600 text-white hover:bg-emerald-500;
+  @apply focus:ring-emerald-500;
+}
+
+.btn-secondary {
+  @apply bg-slate-700 text-slate-200 hover:bg-slate-600;
+  @apply focus:ring-slate-500;
+}
+
+.btn-danger {
+  @apply bg-red-600 text-white hover:bg-red-500;
+  @apply focus:ring-red-500;
+}
+
+.btn-ghost {
+  @apply text-slate-400 hover:text-slate-200 hover:bg-slate-800;
+  @apply focus:ring-slate-500;
+}
+
